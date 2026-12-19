@@ -15,7 +15,10 @@ import com.ems.service.EmployeeService;
 
 @RestController
 @RequestMapping("/api/employees")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(originPatterns = {
+    "http://localhost:5173",
+    "https://*.vercel.app"
+})
 public class EmployeeController {
 
     private final EmployeeService employeeService;

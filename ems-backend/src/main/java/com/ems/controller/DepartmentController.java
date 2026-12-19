@@ -15,7 +15,10 @@ import com.ems.service.DepartmentService;
 
 @RestController
 @RequestMapping("/api/departments")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(originPatterns = {
+    "http://localhost:5173",
+    "https://*.vercel.app"
+})
 public class DepartmentController {
 
     private final DepartmentService departmentService;
