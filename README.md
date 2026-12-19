@@ -71,6 +71,42 @@ The application follows a layered backend architecture and a component-based fro
 - **DTO:** Transfers request and response data.
 - **Exception Handling:** Handles application errors and invalid requests.
 
+## Live Demo
+
+Employee Management System (EMS) is deployed and accessible online.
+
+- **Frontend:** [Open Live Application](https://employee-management-system-jet-chi.vercel.app/)
+- **Backend API:** [Spring Boot REST API](https://ems-backend-ta11.onrender.com/api/employees)
+- **GitHub Repository:** [Employee-Management-System](https://github.com/anushaghosh05/Employee-Management-System)
+
+## Deployment Architecture
+
+The application uses a cloud-based deployment architecture:
+
+| Component | Technology | Hosting |
+|---|---|---|
+| Frontend | React.js, Vite, Bootstrap | Vercel |
+| Backend | Java 21, Spring Boot | Render |
+| Database | MySQL-compatible TiDB | TiDB Cloud |
+| Version Control | Git, GitHub | GitHub |
+
+```text
+             User
+               |
+               v
+       React.js Frontend
+            (Vercel)
+               |
+               | REST API
+               v
+      Spring Boot Backend
+            (Render)
+               |
+               | JDBC / Hibernate
+               v
+        TiDB Cloud Database
+          (MySQL Compatible)
+
 ## Project Structure
 
 ```text
